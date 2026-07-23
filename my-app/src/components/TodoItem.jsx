@@ -1,8 +1,9 @@
 
 
-function TodoItem() {
+function TodoItem({todo}) {
 
-    return(<li>Tarea .... </li>)
+    const {id, task} = todo;
+    return(<li className="list-group-item">{task} </li>)
 
 }
 
